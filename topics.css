@@ -1,0 +1,131 @@
+/* Browse-by-topic panel (uses category colour variables from styles.css). */
+.topic-panel {
+  margin: var(--s4) 0 0;
+  padding: var(--s3);
+  border-radius: var(--radius);
+  background: var(--surface);
+  border: 1px solid var(--border);
+  box-shadow: var(--shadow);
+}
+
+.topic-title {
+  margin: 0 0 var(--s2);
+  font-size: 1.05rem;
+  color: inherit;
+}
+
+.topic-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.75rem;
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+@media (min-width: 720px) {
+  .topic-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}
+
+@media (min-width: 1000px) {
+  .topic-grid { grid-template-columns: repeat(6, minmax(0, 1fr)); }
+}
+
+.topic-tile {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.4rem;
+  min-height: 44px;
+  padding: 1rem 0.5rem;
+  border-radius: var(--radius);
+  text-align: center;
+  text-decoration: none;
+  color: var(--text);
+  background: var(--surface);
+  border: 1px solid var(--border);
+  transition: box-shadow 0.2s ease, border-color 0.2s ease;
+}
+
+.topic-tile:hover,
+.topic-tile:focus-visible {
+  border-color: var(--cat, var(--primary));
+  box-shadow: var(--shadow-lift);
+  color: var(--text);
+}
+
+.topic-tile:focus-visible {
+  outline: 2px solid var(--cat, var(--primary));
+  outline-offset: 3px;
+}
+
+.topic-badge {
+  width: 56px;
+  height: 56px;
+  border-radius: 6px;
+  display: grid;
+  place-items: center;
+  color: #ffffff;
+  background: var(--cat, var(--primary));
+}
+
+.topic-badge .cat-icon {
+  position: static;
+  transform: none;
+  display: grid;
+  place-items: center;
+  width: 100%;
+  height: 100%;
+  color: #ffffff;
+}
+
+.topic-badge svg {
+  width: 28px;
+  height: 28px;
+  stroke: currentColor;
+  fill: none;
+  display: block;
+}
+
+.topic-name {
+  font-weight: 700;
+  font-size: 0.92rem;
+  line-height: 1.25;
+}
+
+.topic-count {
+  font-size: 0.78rem;
+  color: var(--muted);
+}
+
+/* Popular guides: 3 guides per page, pages rotate automatically */
+#popular-list {
+  display: block;
+}
+
+#popular-list .pop-page {
+  display: none;
+  flex-direction: column;
+  gap: 0.6rem;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+#popular-list .pop-page.is-active {
+  display: flex;
+  animation: popFade 0.5s ease;
+}
+
+#popular-list .pop-page li {
+  margin: 0;
+}
+
+@keyframes popFade {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  #popular-list .pop-page.is-active { animation: none; }
+}
