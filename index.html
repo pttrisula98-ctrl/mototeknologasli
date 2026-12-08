@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title data-i18n="meta_title">mototechnolog: Learn Insurance Step by Step</title>
+  <meta name="description" content="Free, plain-language guides on motorbike maintenance costs and vehicle insurance, plus practical claim guidance.">
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5124468974106532" crossorigin="anonymous"></script>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="topics.css">
+</head>
+<body>
+  <a class="skip-link" href="#main" data-i18n="skip_link">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="/">
+        <span class="brand-mark" aria-hidden="true">MT</span>
+        <span data-i18n="brand">mototechnolog</span>
+      </a>
+      <nav class="site-nav" aria-label="Main">
+        <a href="/" data-nav="home" data-i18n="nav_home">Home</a>
+        <a href="/lessons" data-nav="lessons" data-i18n="nav_guides">Guides</a>
+        <a href="/lessons?cat=maintenance" data-i18n="filter_maintenance">Maintenance</a>
+        <a href="/lessons?cat=insurance" data-i18n="filter_insurance">Insurance</a>
+        <a href="/lessons?cat=finance" data-i18n="filter_finance">Finance</a>
+        <a href="/lessons?cat=electric" data-i18n="filter_electric">Electric</a>
+        <a href="/about" data-nav="about" data-i18n="nav_about">About</a>
+        <a href="/contact" data-nav="contact" data-i18n="nav_contact">Contact</a>
+      </nav>
+      <button type="button" class="icon-btn" id="open-search">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
+      </button>
+    </div>
+  </header>
+
+  <main id="main" class="wrap">
+    <!-- HOME -->
+    <section data-view="home" aria-labelledby="home-title">
+      <h1 id="home-title" class="sr-only" data-i18n="hero_title">Learn insurance step by step.</h1>
+
+      <div class="ad-slot" role="note">
+        <span data-i18n="ad_label">Advertisement</span>
+      </div>
+
+      <div class="home-top">
+        <section class="home-col" aria-labelledby="popular-title">
+          <h2 class="col-title" id="popular-title" data-i18n="popular_heading">Popular guides</h2>
+          <div class="slider popular-slider" id="popular-slider" aria-labelledby="popular-title">
+            <div class="slider-track" id="popular-list" aria-live="polite"></div>
+            <div class="slider-controls">
+              <button type="button" class="slider-btn" id="popular-prev">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 18l-6-6 6-6"/></svg>
+              </button>
+              <div class="slider-dots" id="popular-dots"></div>
+              <button type="button" class="slider-btn" id="popular-next">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18l6-6-6-6"/></svg>
+              </button>
+            </div>
+          </div>
+        </section>
+
+        <section class="home-col" aria-labelledby="top-title">
+          <h2 class="col-title" id="top-title" data-i18n="top_story_heading">Top story</h2>
+          <div class="slider" id="top-slider" aria-labelledby="top-title">
+            <div class="slider-track" id="top-story" aria-live="polite"></div>
+            <div class="slider-controls">
+              <button type="button" class="slider-btn" id="top-prev">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 18l-6-6 6-6"/></svg>
+              </button>
+              <div class="slider-dots" id="top-dots"></div>
+              <button type="button" class="slider-btn" id="top-next">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18l6-6-6-6"/></svg>
+              </button>
+            </div>
+          </div>
+        </section>
+
+        <section class="home-col" aria-labelledby="latest-title">
+          <h2 class="col-title" id="latest-title" data-i18n="latest_heading">Latest</h2>
+          <div class="latest-list" id="latest-list"></div>
+        </section>
+      </div>
+
+      <section class="topic-panel" aria-labelledby="topics-title">
+        <h2 class="topic-title" id="topics-title" data-i18n="home_topics">Browse by topic</h2>
+        <ul class="topic-grid" id="topic-grid"></ul>
+      </section>
+
+      <div id="category-sections"></div>
+
+      <aside class="newsletter card" aria-labelledby="newsletter-title">
+        <h2 id="newsletter-title" data-i18n="newsletter_title">One practical insurance tip a week</h2>
+        <p data-i18n="newsletter_text">A short, no-fluff tip every week. Unsubscribe anytime.</p>
+        <form id="newsletter-form" novalidate>
+          <label for="newsletter-email" data-i18n="newsletter_label">Email address</label>
+          <div class="inline-form">
+            <input id="newsletter-email" type="email" autocomplete="email" data-i18n-placeholder="newsletter_placeholder" placeholder="you@example.com">
+            <button type="submit" class="btn btn-accent" data-i18n="newsletter_subscribe">Subscribe</button>
+          </div>
+          <p class="form-msg" id="newsletter-msg" role="status" aria-live="polite"></p>
+        </form>
+      </aside>
+    </section>
+
+    <!-- LESSON LIST -->
+    <section data-view="lessons" aria-labelledby="lessons-title" hidden>
+      <p class="eyebrow" data-i18n="nav_guides">Guides</p>
+      <h1 id="lessons-title" data-i18n="lessons_title">All lessons</h1>
+      <p class="lead" data-i18n="lessons_intro">Short, practical lessons written in plain language.</p>
+
+      <div class="toolbar">
+        <label for="lesson-search" class="sr-only" data-i18n="search_label">Search lessons</label>
+        <input id="lesson-search" type="search" data-i18n-placeholder="search_placeholder" placeholder="Search lessons...">
+        <div class="chips" role="group" aria-label="Filter by topic" id="filter-chips">
+          <button type="button" class="chip is-active" data-cat="all" aria-pressed="true" data-i18n="filter_all">All</button>
+          <button type="button" class="chip" data-cat="maintenance" aria-pressed="false" data-i18n="filter_maintenance">Maintenance</button>
+          <button type="button" class="chip" data-cat="insurance" aria-pressed="false" data-i18n="filter_insurance">Insurance</button>
+          <button type="button" class="chip" data-cat="finance" aria-pressed="false" data-i18n="filter_finance">Finance</button>
+          <button type="button" class="chip" data-cat="electric" aria-pressed="false" data-i18n="filter_electric">Electric</button>
+        </div>
+      </div>
+
+      <p class="empty" id="lesson-empty" data-i18n="no_results" hidden>No lessons match your search.</p>
+      <div class="card-grid" id="lesson-list"></div>
+    </section>
+
+    <!-- LESSON DETAIL -->
+    <section data-view="lesson" aria-labelledby="lesson-title-el" hidden>
+      <a class="back-link" href="/lessons" data-i18n="lesson_back">Back to lessons</a>
+      <p class="eyebrow" id="lesson-cat"></p>
+      <h1 id="lesson-title-el"></h1>
+      <p class="meta" id="lesson-meta"></p>
+      <p class="lead" id="lesson-summary"></p>
+      <div class="lesson-body" id="lesson-body"></div>
+      <h2 class="section-title" data-i18n="faq_heading">Frequently asked questions</h2>
+      <div id="lesson-faq"></div>
+    </section>
+
+    <!-- ABOUT -->
+    <section data-view="about" aria-labelledby="about-title" hidden>
+      <p class="eyebrow" data-i18n="nav_about">About</p>
+      <h1 id="about-title" data-i18n="about_title">About mototechnolog</h1>
+      <div class="card prose">
+        <h2 data-i18n="about_what_heading">What is mototechnolog?</h2>
+        <p data-i18n="about_what_body">mototechnolog is a free library of practical insurance lessons.</p>
+        <h2 data-i18n="about_disclaimer_heading">Not insurance advice</h2>
+        <p data-i18n="about_disclaimer_body">mototechnolog is an educational resource.</p>
+        <h2 data-i18n="about_privacy_heading">Privacy</h2>
+        <p data-i18n="about_privacy_body">We do not require an account.</p>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section data-view="contact" aria-labelledby="contact-title" hidden>
+      <p class="eyebrow" data-i18n="nav_contact">Contact</p>
+      <h1 id="contact-title" data-i18n="contact_title">Contact us</h1>
+      <p class="lead" data-i18n="contact_intro">Questions, feedback, or corrections? Send us a message.</p>
+      <form id="contact-form" class="card form-stack" novalidate>
+        <div class="field">
+          <label for="contact-name" data-i18n="contact_name">Name</label>
+          <input id="contact-name" type="text" autocomplete="name" data-i18n-placeholder="contact_name_placeholder" placeholder="Your name">
+          <p class="field-error" data-error-for="contact-name" role="alert"></p>
+        </div>
+        <div class="field">
+          <label for="contact-email" data-i18n="contact_email">Email</label>
+          <input id="contact-email" type="email" autocomplete="email" data-i18n-placeholder="newsletter_placeholder" placeholder="you@example.com">
+          <p class="field-error" data-error-for="contact-email" role="alert"></p>
+        </div>
+        <div class="field">
+          <label for="contact-message" data-i18n="contact_message">Message</label>
+          <textarea id="contact-message" rows="5" data-i18n-placeholder="contact_message_placeholder" placeholder="How can we help?"></textarea>
+          <p class="field-error" data-error-for="contact-message" role="alert"></p>
+        </div>
+        <button type="submit" class="btn btn-primary" data-i18n="contact_send">Send message</button>
+        <p class="form-msg" id="contact-msg" role="status" aria-live="polite"></p>
+        <p class="meta" id="contact-direct"></p>
+      </form>
+    </section>
+
+    <!-- EDITORIAL POLICY -->
+    <section data-view="editorial" aria-labelledby="editorial-title" hidden>
+      <p class="eyebrow" data-i18n="nav_editorial">Editorial Policy</p>
+      <h1 id="editorial-title" data-i18n="editorial_title">Editorial Policy</h1>
+      <p class="lead" data-i18n="editorial_intro">How we research, write, review, and correct the lessons on mototechnolog.</p>
+      <div class="card prose">
+        <h2 data-i18n="editorial_purpose_heading">Our purpose</h2>
+        <p data-i18n="editorial_purpose_body">mototechnolog explains motorbike maintenance costs and vehicle insurance in plain language so readers can plan their spending and understand their options before they buy coverage or file a claim.</p>
+        <h2 data-i18n="editorial_sources_heading">Where our information comes from</h2>
+        <p data-i18n="editorial_sources_body">We base lessons on public sources such as state insurance department guidance, consumer protection agencies, and published policy wording. Where rules differ by country or state, we say so. We do not present one rule as universal.</p>
+        <h2 data-i18n="editorial_review_heading">How content is reviewed</h2>
+        <p data-i18n="editorial_review_body">Each lesson is written, checked against its sources, and reviewed for clarity before publication. We update lessons when rules, terms, or widely cited figures change, and each lesson shows the date it was last updated.</p>
+        <h2 data-i18n="editorial_corrections_heading">Corrections</h2>
+        <p data-i18n="editorial_corrections_body">If you spot an error, tell us at hello@mototechnolog.com. We fix confirmed errors as soon as we can and note significant changes on the lesson.</p>
+        <h2 data-i18n="editorial_independence_heading">Independence</h2>
+        <p data-i18n="editorial_independence_body">Our lessons are educational. We do not sell insurance, and we do not accept payment to recommend a specific insurer or product. Advertising, when shown, is kept separate from editorial content.</p>
+      </div>
+    </section>
+
+    <!-- PRIVACY POLICY -->
+    <section data-view="privacy" aria-labelledby="privacy-title" hidden>
+      <p class="eyebrow" data-i18n="nav_privacy">Privacy Policy</p>
+      <h1 id="privacy-title" data-i18n="privacy_title">Privacy Policy</h1>
+      <p class="lead" data-i18n="privacy_intro">What information we collect, why, and how you can control it.</p>
+      <div class="card prose">
+        <h2 data-i18n="privacy_collect_heading">Information we collect</h2>
+        <p data-i18n="privacy_collect_body">mototechnolog does not require an account. If you subscribe to the newsletter, we store the email address you enter. If you send a contact message, we receive the name, email, and message you write. We do not ask for policy numbers, medical records, or other sensitive personal data.</p>
+        <h2 data-i18n="privacy_storage_heading">Where data is stored</h2>
+        <p data-i18n="privacy_storage_body">The newsletter form does not send your email to a mailing service yet. The address you type is saved only in your browser's app storage, so it can be filled in next time, and it is not shared with anyone. Contact messages are sent through your own email app, and we do not store them on the site.</p>
+        <h2 data-i18n="privacy_ads_heading">Advertising and cookies</h2>
+        <p data-i18n="privacy_ads_body">Advertising partners, such as Google AdSense, may use cookies or similar technology to show ads and measure performance. You can manage ad personalization in your browser settings and in Google's ad settings.</p>
+        <h2 data-i18n="privacy_rights_heading">Your choices</h2>
+        <p data-i18n="privacy_rights_body">You can clear your saved email from your browser, or ask us to delete any information you sent us by writing to hello@mototechnolog.com.</p>
+        <h2 data-i18n="privacy_changes_heading">Changes to this policy</h2>
+        <p data-i18n="privacy_changes_body">We may update this policy when our practices change. Important changes will be noted on this page.</p>
+      </div>
+    </section>
+
+    <!-- TERMS OF USE -->
+    <section data-view="terms" aria-labelledby="terms-title" hidden>
+      <p class="eyebrow" data-i18n="nav_terms">Terms of Use</p>
+      <h1 id="terms-title" data-i18n="terms_title">Terms of Use</h1>
+      <p class="lead" data-i18n="terms_intro">The rules for using mototechnolog.</p>
+      <div class="card prose">
+        <h2 data-i18n="terms_use_heading">Using the site</h2>
+        <p data-i18n="terms_use_body">mototechnolog is free to read for personal, non-commercial use. Do not misuse the site, interfere with how it works, or copy large parts of our lessons without permission. You may quote short passages with a link back to the lesson.</p>
+        <h2 data-i18n="terms_info_heading">Information only</h2>
+        <p data-i18n="terms_info_body">Content on this site is general education. It is not insurance, legal, tax, or financial advice, and it does not create a professional relationship. See our Disclaimer for more.</p>
+        <h2 data-i18n="terms_accuracy_heading">Accuracy</h2>
+        <p data-i18n="terms_accuracy_body">We work to keep lessons accurate and current, but insurance rules and products vary and change. We do not guarantee that every detail applies to your situation or is complete.</p>
+        <h2 data-i18n="terms_links_heading">Links to other sites</h2>
+        <p data-i18n="terms_links_body">The site may link to third-party websites. We do not control them and are not responsible for their content or practices.</p>
+        <h2 data-i18n="terms_liability_heading">Limitation of liability</h2>
+        <p data-i18n="terms_liability_body">To the fullest extent the law allows, mototechnolog is not liable for losses that result from using or relying on the site. Your use of the site is at your own risk.</p>
+        <h2 data-i18n="terms_changes_heading">Changes</h2>
+        <p data-i18n="terms_changes_body">We may update these terms. Continued use of the site after an update means you accept the revised terms.</p>
+      </div>
+    </section>
+
+    <!-- DISCLAIMER -->
+    <section data-view="disclaimer" aria-labelledby="disclaimer-title" hidden>
+      <p class="eyebrow" data-i18n="nav_disclaimer">Disclaimer</p>
+      <h1 id="disclaimer-title" data-i18n="disclaimer_title">Disclaimer</h1>
+      <p class="lead" data-i18n="disclaimer_intro">Please read this before you make any decision based on our lessons.</p>
+      <div class="card prose">
+        <h2 data-i18n="disclaimer_not_advice_heading">Not professional advice</h2>
+        <p data-i18n="disclaimer_not_advice_body">mototechnolog is an educational resource. We are not an insurer, broker, agent, lawyer, or financial adviser. Nothing on this site is a recommendation to buy, keep, or cancel any policy.</p>
+        <h2 data-i18n="disclaimer_policy_heading">Your policy comes first</h2>
+        <p data-i18n="disclaimer_policy_body">Your own policy wording, declarations page, and benefit summary decide what is covered. Read them carefully, and ask your insurer or a licensed professional when something is unclear.</p>
+        <h2 data-i18n="disclaimer_figures_heading">Examples and figures</h2>
+        <p data-i18n="disclaimer_figures_body">Examples, percentages, and costs are simplified for teaching. Real premiums, deductibles, and claim outcomes depend on your location, insurer, policy, and history.</p>
+        <h2 data-i18n="disclaimer_claims_heading">Claims and emergencies</h2>
+        <p data-i18n="disclaimer_claims_body">For an active claim, a dispute, or a medical or legal emergency, contact your insurer or the appropriate authority directly. Do not rely on this site for urgent decisions.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <nav class="footer-nav" aria-label="Legal">
+        <a href="/editorial" data-nav="editorial" data-i18n="nav_editorial">Editorial Policy</a>
+        <a href="/privacy" data-nav="privacy" data-i18n="nav_privacy">Privacy Policy</a>
+        <a href="/terms" data-nav="terms" data-i18n="nav_terms">Terms of Use</a>
+        <a href="/disclaimer" data-nav="disclaimer" data-i18n="nav_disclaimer">Disclaimer</a>
+      </nav>
+      <p data-i18n="footer_disclaimer">Educational content only. Not insurance advice.</p>
+    </div>
+  </footer>
+
+  <script type="module" src="main.js"></script>
+</body>
+</html>
